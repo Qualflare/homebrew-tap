@@ -12,26 +12,26 @@ cask "qf" do
     end
   end
 
-  version "0.9.0"
+  version "0.9.1"
 
   on_macos do
     on_intel do
-      sha256 "2d1ce26acc0226fe6f519ca38e10b395bb6c456bd80502080b2bc46a5b77c545"
+      sha256 "59f2d5e41a2504c7b5cef00917fd45e3b14d6365ed0b2d89b00c78f590ee8472"
       url "https://github.com/qualflare/qualflare-cli/releases/download/v#{version}/qf_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "54142e8514f474a18ac5836cf2ae76bca36e25db13c1052ebdb837ee0593f64f"
+      sha256 "8b1b82fdb8c5172dd79b4a4960c5802a95dc1dd9a2e1123bd8baf36f431d3b3d"
       url "https://github.com/qualflare/qualflare-cli/releases/download/v#{version}/qf_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "05bf35742d1c7b09ef50e42365929407a4ff12fda61a8c0c584607c587f3e467"
+      sha256 "c76c563e078555e351f27b4e0fb3d7d4c99b6bcc35f4cd38894e2d059b82aa11"
       url "https://github.com/qualflare/qualflare-cli/releases/download/v#{version}/qf_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "020c667c6212a405d1ff425f18162e6c06f69663a482af237227ea46e19d6616"
+      sha256 "316808d3f4a199504d0e3cc8f8b76524b09324642921d85c572cb89cfd8dfb97"
       url "https://github.com/qualflare/qualflare-cli/releases/download/v#{version}/qf_#{version}_linux_arm64.tar.gz"
     end
   end
